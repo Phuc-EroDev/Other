@@ -1,0 +1,32 @@
+    <html>
+        <head>
+            <Script language="JavaScript">
+                function doichu(){
+                    var ch1 = document.f1.t1.value
+                    var ch2 = ""
+                    for (var i = 0; i < ch1.length; i++){
+                    if(ch1[i].charCodeAt(0) >= 65 && ch1[i].charCodeAt(0) <= 90){
+        var ch = String.fromCharCode(ch1[i].charCodeAt(0) + 32)
+        ch2 += ch
+    }
+
+    else if(ch1[i].charCodeAt(0) >= 97 && ch1[i].charCodeAt(0) <= 122){
+        var ch = String.fromCharCode(ch1[i].charCodeAt(0) - 32)
+        ch2 += ch
+    }   
+    else
+        ch2 += ch1[i]
+    }
+    document.f1.t2.value=ch2
+                    
+                }
+            </Script> 
+        </head>
+        <body>
+            <form name="f1">
+                <input type="text" name="t1" value=""onblur="doichu()">
+                <input type="text" name="t2" value="">
+            </form>
+        </body>
+        
+    </html>

@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    width: 1100px;
+    margin: 0;
+}
+header{
+    height: 5px;
+    background: rgb(127, 191, 255);
+}
+header img{
+    width: 150px;   
+    height: 150px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.search{
+    margin-top: 25px;
+    margin-left: 800px;
+}
+h2{ 
+    margin-top: 20px;
+    margin-left: 230px;
+    color: rgb(127, 191, 255);
+    font-family: sans-serif;
+}
+nav{
+    width: 1100px;
+    margin-top: 40px;
+    height: 30px;
+    background:white;
+}
+nav .menu ul{
+    list-style: none;
+}
+nav .menu ul li{
+    margin-left: 10px;
+    float: left;
+    line-height: 30px;
+    padding: 0 15px;    
+}
+nav .menu ul li a{
+    color: black;
+    font-size: 12px;
+    text-decoration: none;
+}
+.box{
+    margin-top: 10px;
+    width: 1100px;
+    background: rgba(240, 237, 237, 0.936);
+    font-language-override: normal;
+}
+nav .menu2 h4{
+    color: aqua;
+}
+nav .menu2 ul{
+    list-style: none;
+}
+nav .menu2 ul li{
+    margin-left: 40px; 
+    line-height: 35px;
+}
+nav .menu2 ul li a{
+    color: black;
+    font-size: 15px;
+    text-decoration: none;
+}
+article h3{
+    margin-left: 260px;
+}
+article .new_list .item1 img{   
+    margin-left: 0px;
+    width: 230;
+    height: 160px;
+    float: left;
+}
+article .new_list .item1{
+    margin-left: 240px;
+    width: 15%;
+    height: 4%;   
+}
+article .new_list .item2 img{   
+    margin-left: 0px;
+    width: 230;
+    height: 160px;
+    float: left;
+}
+article .new_list .item2{
+    margin-left: 500px;
+    width: 15%;
+    height: 4%;   
+}
+article .new_list .item3 img{   
+    margin-left: 0px;
+    width: 230;
+    height: 160px;
+    float: left;
+}
+article .new_list .item3{
+    margin-left: 760px;
+    width: 15%;
+    height: 4%;   
+}
